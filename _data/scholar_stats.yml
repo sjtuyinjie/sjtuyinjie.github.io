@@ -1,5 +1,5 @@
-citations: 774
-updated_at: "2026-12-04"
+citations: 776
+updated_at: "2026-12-05"
 papers:
   - name: "M2DGR"
     citations: 429
@@ -20,4 +20,4 @@ papers:
   - name: "Sky-GVINS"
     citations: 28
   - name: "Others"
-    citations: 22
+    citations: 24
