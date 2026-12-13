@@ -1,8 +1,8 @@
-citations: 784
+citations: 785
 updated_at: "2026-12-13"
 papers:
   - name: "M2DGR"
-    citations: 430
+    citations: 431
   - name: "EN-SLAM"
     citations: 48
   - name: "M2C-GVIO"
