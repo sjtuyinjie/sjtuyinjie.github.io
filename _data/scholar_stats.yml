@@ -1,8 +1,8 @@
-citations: 801
+citations: 804
 updated_at: "2026-12-24"
 papers:
   - name: "M2DGR"
-    citations: 433
+    citations: 436
   - name: "M3DGR & GF2"
     citations: 51
   - name: "M2C-GVIO"
