@@ -1,8 +1,8 @@
-citations: 809
-updated_at: "2026-12-27"
+citations: 810
+updated_at: "2026-12-28"
 papers:
   - name: "M2DGR"
-    citations: 438
+    citations: 439
   - name: "M3DGR & GF2"
     citations: 53
   - name: "EN-SLAM"
