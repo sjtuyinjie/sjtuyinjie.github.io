@@ -1,13 +1,13 @@
-citations: 810
-updated_at: "2026-12-30"
+citations: 813
+updated_at: "2026-12-31"
 papers:
   - name: "M2DGR"
-    citations: 439
+    citations: 441
   - name: "M3DGR & GF2"
     citations: 53
-  - name: "EN-SLAM"
-    citations: 49
   - name: "M2C-GVIO"
+    citations: 50
+  - name: "EN-SLAM"
     citations: 49
   - name: "LIGO"
     citations: 48
