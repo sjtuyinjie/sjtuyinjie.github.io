@@ -1,4 +1,23 @@
-citations: 2025
+citations: 815
 updated_at: "2027-01-01"
 papers:
-  []
+  - name: "M2DGR"
+    citations: 442
+  - name: "M3DGR & GF2"
+    citations: 53
+  - name: "M2C-GVIO"
+    citations: 50
+  - name: "LIGO"
+    citations: 49
+  - name: "EN-SLAM"
+    citations: 49
+  - name: "Ground-Fusion"
+    citations: 48
+  - name: "Innovation-KF"
+    citations: 34
+  - name: "Ground-Challenge"
+    citations: 32
+  - name: "Sky-GVINS"
+    citations: 30
+  - name: "Others"
+    citations: 28
